@@ -11,7 +11,7 @@ function App() {
   const handleGenerate = async () => {
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/generate', {
+      const response = await fetch('https://daily-wisdom-backend.onrender.com/generate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ theme }),
